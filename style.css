@@ -1,0 +1,68 @@
+/* VAMOS FALAR DE POSITION
+
+      position: static (padrão) - não aceita valores de top, botton, right e left.
+      posiion: fixed - fixa o elemento na tela.
+      position: sticky - age como um adesivo, fixa o elemento só onde eu determinar.
+      position: relative - posição relativa a posição inicial dele.
+      position: absolute - posição absoluta(fixa) a algumelemento ou a página.
+                           - se não tiver pai / pai for static -> posiciona a
+                           - se o pai NÃO for static -> posiciona referente ao pai.
+
+      propriedades:
+           - top
+           - botton
+           - left
+           - right   
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 200vw;
+    width: 200vw;
+}
+
+.div-dad {
+    height: 310px;
+    width: 310px;
+    background-color: #0f0e0f;
+    margin-left: 5px;
+    margin-top: 5px;
+    position: absolute;
+}
+
+.div-son {
+    height: 150px;
+    width: 150px;
+    background-color: #FFFF00;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+.tanana {
+    background-color: red;
+    width: 150px;
+    height: 150px;
+    position: fixed;
+    margin-top: 10px;
+    margin-left:160px;
+}
+
+.tex {
+    background-color: blue;
+    width: 300px;
+    height: 150px;
+    position: fixed;
+    margin-top: 160px;
+    margin-left: 10px;
+}
+
+.quarta {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(139, 207, 2);
+    position: fixed;
+    margin-top: 160px;
+    margin-left: 160px;
+}
